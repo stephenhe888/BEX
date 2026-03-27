@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BEX.im - Decentralized AI Prediction Platform</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        body {
+            background-color: #0d1117;
+            color: #e6edf3;
+            line-height: 1.7;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* NAVBAR */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-bottom: 1px solid #21262d;
+            position: sticky;
+            top: 0;
+            background: #0d1117;
+            z-index: 999;
+        }
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #58a6ff;
+        }
+        .nav-links a {
+            color: #e6edf3;
+            text-decoration: none;
+            margin-left: 24px;
+            font-size: 15px;
+        }
+        .nav-links a:hover {
+            color: #58a6ff;
+        }
+
+        /* HERO */
+        .hero {
+            text-align: center;
+            padding: 80px 0;
+        }
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .hero p {
+            font-size: 18px;
+            color: #c9d1d9;
+            max-width: 650px;
+            margin: 0 auto 30px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 14px 30px;
+            background: #58a6ff;
+            color: #0d1117;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .btn:hover {
+            opacity: 0.9;
+        }
+
+        /* SECTION */
+        .section {
+            padding: 60px 0;
+        }
+        .section-title {
+            font-size: 28px;
+            color: #58a6ff;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        /* FEATURES */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-top: 20px;
+        }
+        .feature-card {
+            background: #161b22;
+            padding: 28px;
+            border-radius: 12px;
+            border: 1px solid #21262d;
+        }
+        .feature-card h3 {
+            color: #58a6ff;
+            margin-bottom: 12px;
+            font-size: 18px;
+        }
+        .feature-card p {
+            color: #c9d1d9;
+            font-size: 15px;
+        }
+
+        /* ROADMAP */
+        .roadmap-item {
+            border-left: 2px solid #58a6ff;
+            padding-left: 20px;
+            margin: 28px 0;
+        }
+        .roadmap-date {
+            font-weight: bold;
+            color: #58a6ff;
+            font-size: 16px;
+        }
+        .roadmap-content {
+            margin-top: 6px;
+            color: #e6edf3;
+        }
+
+        /* LINKS */
+        .link-group {
+            margin: 10px 0;
+        }
+        .link-group a {
+            color: #e6edf3;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .link-group a:hover {
+            color: #58a6ff;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            border-top: 1px solid #21262d;
+            margin-top: 40px;
+            color: #8b949e;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .features {
+                grid-template-columns: 1fr;
+            }
+            .hero h1 {
+                font-size: 34px;
+            }
+            .nav-links a {
+                margin-left: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <!-- NAV -->
+    <nav>
+        <div class="logo">BEX.im</div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="#roadmap">Roadmap</a>
+            <a href="#links">Links</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Decentralized AI Prediction Platform</h1>
+        <p>Trade your judgment, earn rewards, powered by AI & blockchain technology. Transparent, secure, and global.</p>
+        <a href="#links" class="btn">Join Community</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+        <h2 class="section-title">About BEX.im</h2>
+        <div style="max-width:700px; margin:0 auto; text-align:center; color:#c9d1d9;">
+            <p>BEX.im is a decentralized prediction platform focusing on sports markets, AI analysis, and on-chain transparency.</p>
+            <br>
+            <p>Our mission: Let everyone trade their judgment and earn global rewards.</p>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section" id="features">
+        <h2 class="section-title">Core Features</h2>
+        <div class="features">
+            <div class="feature-card">
+                <h3>Prediction Markets</h3>
+                <p>Zero & LMSR markets, real-time trading, multi-sport support, fully on-chain settlement.</p>
+            </div>
+            <div class="feature-card">
+                <h3>AI Analysis</h3>
+                <p>5-model football AI system, 83%+ high confidence accuracy, professional odds insights.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Entertainment Games</h3>
+                <p>Fair games powered by Chainlink VRF: Dice, Plinko, Roulette, and more.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Non-Custodial</h3>
+                <p>Users control funds at all times. Smart contracts ensure transparency and security.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Token Ecosystem</h3>
+                <p>Transaction mining, referral rewards, tier benefits, and global community incentives.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Global Community</h3>
+                <p>Multi-language support, global marketing, KOL cooperation, and regional expansion.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROADMAP -->
+    <section class="section" id="roadmap">
+        <h2 class="section-title">Roadmap 2026</h2>
+        <div style="max-width:700px; margin:0 auto;">
+            <div class="roadmap-item">
+                <div class="roadmap-date">Q1 2026</div>
+                <div class="roadmap-content">Platform Core Development ， Smart Contract Audit ， AI Model Testing</div>
+            </div>
+            <div class="roadmap-item">
+                <div class="roadmap-date">Q2 2026</div>
+                <div class="roadmap-content">Beta Version Launch ， Prediction Market Open ， Football AI Integration</div>
+            </div>
+            <div class="roadmap-item">
+                <div class="roadmap-date">Q3 2026</div>
+                <div class="roadmap-content">Official Website 2.0 ， Games Launch ， Global Community Expansion</div>
+            </div>
+            <div class="roadmap-item">
+                <div class="roadmap-date">Q4 2026</div>
+                <div class="roadmap-content">Full Platform Upgrade ， Token Ecosystem ， Global Marketing</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OFFICIAL LINKS -->
+    <section class="section" id="links">
+        <h2 class="section-title">Official Links</h2>
+        <div style="max-width:700px; margin:0 auto;">
+            <div class="link-group">?? <a href="https://bex.im" target="_blank">Website: https://bex.im</a></div>
+            <div class="link-group">?? <a href="https://x.com/BEXimofficial" target="_blank">X: https://x.com/BEXimofficial</a></div>
+            <div class="link-group">?? <a href="https://t.me/beximofficial" target="_blank">Telegram: https://t.me/beximofficial</a></div>
+            <div class="link-group">?? <a href="https://docs.bex.im" target="_blank">GitBook: https://docs.bex.im</a></div>
+            <div class="link-group">?? <a href="https://medium.com/@bexim" target="_blank">Medium: https://medium.com/@bexim</a></div>
+            <div class="link-group">?? <a href="https://linktr.ee/bexim" target="_blank">Linktree: https://linktr.ee/bexim</a></div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        ? 2026 BEX.im | Decentralized AI Prediction Platform
+    </footer>
+</div>
+
+</body>
+</html>
